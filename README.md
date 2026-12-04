@@ -8,7 +8,7 @@
 
 You write the diagram as text: fast, in git, next to the code. Auto-layout ruins the picture. You fix the layout by hand — then change one source line — and the layout is gone.
 
-A visual editor keeps the layout but kills “diagram as code”: the file stops being the source of truth.
+A typical visual editor keeps the layout but kills “diagram as code”: the file stops being the source of truth.
 
 ## The solution
 
@@ -36,7 +36,7 @@ In Obsidian notes use the `sm` / `smalum` fence (Smalum source). Render needs no
 | Render with `SM:` / `%% SM:` overlay | Cloud, sharing, BPMN token simulator |
 | Preview in markdown / `.sm` with no network to `*.smalum.io` | Write overlay from the preview |
 
-Full canvas, cloud, and guest editor live on [app.smalum.io](https://app.smalum.io). The plugin and the site speak the same language and the same overlay.
+Full canvas, cloud, and guest editor live on [app.smalum.io](https://app.smalum.io). The plugin and the site speak the same language and the same overlay. The plugin itself does not edit the canvas with the mouse. In the cloud editor, native BPMN gestures patch the same `.sm` file (ADR-115, [ENH-2965](https://redmine.smalum.io/issues/2965)); other notations stay text-only for structure ([ENH-2033](https://redmine.smalum.io/issues/2033)).
 
 ## Notations
 
