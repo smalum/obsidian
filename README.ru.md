@@ -51,13 +51,19 @@ C -> S: запрос
 | Mermaid | `flowchart`, `sequenceDiagram`, … + `%% SM:` |
 | SQL→ER | `CREATE TABLE` |
 
+## Установка через Community Plugins
+
+Когда листинг живой: Obsidian → Настройки → Сторонние плагины → Обзор → поиск **Smalum** (`id: smalum`).
+
+До этого — BRAT или ручная установка ниже. Канал подачи для мейнтейнеров: [community.obsidian.md](https://community.obsidian.md) → New plugin → `https://github.com/smalum/obsidian` (не PR в `obsidian-releases`).
+
 ## Установка через BRAT
 
 URL: `https://github.com/smalum/obsidian`
 
 Если BRAT пишет **GitHub API rate limit exceeded** — это лимит анонимного GitHub API (~60/час), не ошибка плагина. Подождите сброса **или** вставьте classic PAT со scope `public_repo` в Settings → BRAT (или в поле токена диалога Add plugin).
 
-Тег релиза должен совпадать с `version` в `manifest.json` (без префикса `v`). Превью без белой бумаги: фон заметки, токены как в VS Code. C4-заливки (person / container / ext) **не** инвертируются с темой.
+Тег релиза должен совпадать с `version` в `manifest.json` (без префикса `v`). В assets GitHub Release должны быть отдельно `main.js`, `manifest.json` и `styles.css`. Превью без белой бумаги: фон заметки, токены как в VS Code. C4-заливки (person / container / ext) **не** инвертируются с темой.
 
 ## Установка (ручная)
 
