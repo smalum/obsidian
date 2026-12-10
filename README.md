@@ -50,13 +50,19 @@ Full canvas, cloud, and guest editor live on [app.smalum.io](https://app.smalum.
 | Mermaid | `flowchart`, `sequenceDiagram`, … + `%% SM:` |
 | SQL→ER | `CREATE TABLE` |
 
+## Install via Community Plugins
+
+When the listing is live: Obsidian → Settings → Community plugins → Browse → search **Smalum** (`id: smalum`).
+
+Until then use BRAT or the manual install below. Submission channel for maintainers: [community.obsidian.md](https://community.obsidian.md) → New plugin → `https://github.com/smalum/obsidian` (not a PR to `obsidian-releases`).
+
 ## Install via BRAT
 
 URL: `https://github.com/smalum/obsidian`
 
 If BRAT reports **GitHub API rate limit exceeded**, that is the anonymous GitHub API limit (~60/hour), not a plugin bug. Wait for the reset **or** paste a classic PAT with `public_repo` into Settings → BRAT (or the token field in the Add plugin dialog).
 
-The release tag must match `version` in `manifest.json` (no `v` prefix). Preview without white paper: note background, tokens as in VS Code. C4 fills (person / container / ext) are **not** inverted with the theme.
+The release tag must match `version` in `manifest.json` (no `v` prefix). GitHub Release assets must include `main.js`, `manifest.json`, and `styles.css` as separate files. Preview without white paper: note background, tokens as in VS Code. C4 fills (person / container / ext) are **not** inverted with the theme.
 
 ## Install (manual)
 
