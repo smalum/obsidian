@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 0.2.23 — 2026-12-28
+
+- Rebuilt against the shared parser, layout and renderer to match the current Smalum editor.
+- Introduced the opt-in grid-based geometry profile for portable diagrams. Existing diagrams retain their original coordinate semantics; explicit positions, dimensions, ports and pinned routes remain authoritative.
+- Unified automatic route and label geometry across rendering channels; improved orthogonal corridor placement, terminal turns and parallel edge handling.
+- Improved measured text wrapping and caption placement, including long Unicode database, component and staff labels, activity and state containers, and class/model text.
+- Refined BPMN gateway and lane geometry, C4 routing, infrastructure orthogonal defaults, use-case curves/layout, and contour-aligned UML database/cloud/queue glyphs.
+- Preview remains an offline read-only renderer; no changes to vault storage or editor integration.
+
 ## 0.2.22 — 2026-12-21
 
 - Plugin unfrozen and prepared for Community Plugins (SM-736).
